@@ -1,0 +1,541 @@
+﻿No.,Word,Mnemonic,Meaning,Synonym,Antonym
+1,Abeyance,"Abeyance = A temporary pause.
+মনে করুন, একটি বড় ঘড়ি চলছে। হঠাৎ, কেউ Pause Button চাপল, ঘড়িটি থেমে গেল। কিন্তু এটি স্থায়ীভাবে বন্ধ হয়নি, পরে আবার চলবে।","সাময়িক স্থগিতাবস্থা, মুলতবি অবস্থা।","Suspension, Temporary inactivity, Dormancy",—
+2,Aberrant,"Aberrant = A + Bear + Ant.
+কল্পনা করুন, একটি পিঁপড়ার দলে হঠাৎ একটি ভালুক হাঁটছে! স্বাভাবিক দলের মধ্যে সম্পূর্ণ ব্যতিক্রমী কিছু থাকলেই সেটিকে Aberrant বলা যায়।","অস্বাভাবিক, নিয়মবহির্ভূত, প্রচলিত ধারা থেকে বিচ্যুত।","Abnormal, Deviant, Atypical",—
+3,Abate,"Abate = A storm becoming less intense.
+Think of a storm at sea. After some time, the wind slows down, the waves become calm, and the sky turns clear. That means the storm has abated.",To become less strong or intense; to subside.,"Subside, Diminish, Lessen",—
+4,Abscond,Abscond = Absent + Run away.,"গোপনে পালিয়ে যাওয়া, আত্মগোপন করা।","Flee, Escape, Run away secretly",—
+5,Abstemious,"Abstemious = Abstain from excess.
+অর্থাৎ, অতিরিক্ত ভোগ থেকে বিরত থাকা।
+ভাবুন, সামনে বিরাট খাবারের আয়োজন, কিন্তু একজন মানুষ লোভ না করে অল্প পরিমাণ স্বাস্থ্যকর খাবার খাচ্ছেন।","সংযমী, খাদ্য ও পানীয় গ্রহণে পরিমিতিবোধসম্পন্ন।","Moderate, Temperate, Restrained",—
+6,Admonish,"Admonish = Advice + Warning.
+কেউ ভুল করলে তাকে কঠোরভাবে সতর্ক করা, যেন সে একই ভুল আবার না করে।","সতর্ক কারা, তিরস্কার করা, কঠোরভাবে উপদেশ দেওয়া।","Warn, Reprimand, Scold",—
+7,Adulterate,"Adulterate = Add something inferior.
+মনে করুন, একজন অসাধু দুধ বিক্রেতা খাঁটি দুধের মধ্যে পানি মেশাচ্ছে। এতে দুধের বিশুদ্ধতা নষ্ট হচ্ছে। এটাই Adulterate।","ভেজাল মেশানো, বিশুদ্ধতা নষ্ট করা।","Contaminate, Dilute, Debase",—
+8,Aesthetic,"Aesthetic = Art + Beauty.
+মনে করুন, আপনি একটি আর্ট গ্যালারিতে ঢুকেছেন। সুন্দর ছবি, আলো ও সাজসজ্জা দেখে আপনার মনে হচ্ছে—কী অপূর্ব সৌন্দর্য! এই সৌন্দর্যবোধই Aesthetic।","নান্দনিক, সৌন্দর্যবিষয়ক, সৌন্দর্যবোধ।","Artistic, Beautiful, Tasteful",—
+9,Aggregate,"Aggregate = All gathered together.
+মনে করুন, উঠানে শত শত ছোট পাথর ছড়িয়ে আছে। একজন ঝাড়ু দিয়ে সব পাথর এক জায়গায় জড়ো করছেন।","একত্র করা, সমষ্টি, মোট বা সামগ্রিক।","Collect, Accumulate, Gather",—
+10,Alacrity,"Alacrity শব্দটির উচ্চারণ অনেকটা Electricity (বিদ্যুৎ)-এর মতো। বিদ্যুৎ যেমন দ্রুতগতিতে প্রবাহিত হয়, তেমনি কোনো কাজ অত্যন্ত উদ্যম ও চটপটে ভাব নিয়ে করা।","তৎপরতা, সাগ্রহ চপলতা, সানন্দ প্রস্তুতি।","Eagerness, Cheerful promptness, Enthusiasm",—
+11,Alleviate,"Alleviate শব্দের মধ্যে Lev আছে, যা Light বা হালকা হওয়ার ধারণার সঙ্গে যুক্ত।","উপশম করা, কষ্ট বা যন্ত্রণা কমানো।","Relieve, Ease, Mitigate",—
+12,Ameliorate,"Ameliorate শব্দটি মনে রাখুন Amul দুধের সঙ্গে মিলিয়ে।
+আমূল দুধ খেয়ে একটি দুর্বল শিশুর স্বাস্থ্যেটি উন্নতি ঘটানো হয়।","উন্নত করা, অবস্থার উন্নতি ঘটানো।","Improve, Better, Enhance",—
+13,Amalgamate,"Amalgam = বিভিন্ন উপাদানের মিশ্রণ। ভাবুন, দুটি আলাদা কোম্পানি একসঙ্গে মিলে একটি বড় কোম্পানি তৈরি করছে। অর্থাৎ, তারা Amalgamate করছে।","একীভূত করা, মিলিয়ে দেওয়া, একত্র করা।","Merge, Combine, Unite",—
+14,Ambiguous,"Ambi = দুই বা একাধিক দিক।
+Ambiguous মানে এমন কথা, যার একাধিক অর্থ হতে পারে।","অস্পষ্ট, দ্ব্যর্থক, একাধিক অর্থে ব্যাখ্যাযোগ্য।","Unclear, Vague, Equivocal",—
+15,Ambivalent,"Ambi = দুই দিক + Valence = অনুভূতির টান।
+অর্থাৎ, একই বিষয়ে একসঙ্গে দুই ধরনের অনুভূতি।","দ্বিধাগ্রস্ত, মিশ্র অনুভূতিসম্পন্ন, পরস্পরবিরোধী অনুভূতি থাকা।","Conflicted, Torn, Undecided",—
+16,Anarchy,"An = নেই + Archy = শাসন।
+অর্থাৎ, যেখানে কোনো শাসন নেই, সেখানে Anarchy।","নৈরাজ্য, অরাজকতা, শাসনহীন অবস্থা।","Lawlessness, Chaos, Disorder",—
+17,Anachronism,"Ana = বিপরীত বা ভুল + Chron = সময়।
+অর্থাৎ, ভুল সময়ের কোনো জিনিস।","কালবৈষম্য, যুগের সঙ্গে বেমানান বস্তু বা ঘটনা।","Misdating, Chronological inconsistency, Temporal incongruity",—
+18,Analogous,"Analogy = তুলনা। Analogous মানে এমন দুটি জিনিস, যাদের মধ্যে মিল রয়েছে বা কিছু গুরুত্বপূর্ণ সাদৃশ্য আছে।","সাদৃশ্যপূর্ণ, তুলনীয়, একই রকম।","Similar, Comparable, Corresponding",—
+19,Anomalous,"A + No + Normal
+অর্থাৎ, যা Normal নয়, সেটাই Anomalous।
+সবাই যখন একই নিয়মে চলছে, একজন হঠাৎ সম্পূর্ণ উল্টো আচরণ করছে!","অস্বাভাবিক, অনিয়মিত, প্রচলিত নিয়মের ব্যতিক্রম।","Abnormal, Irregular, Deviant",—
+20,Antipathy,"Anti = বিপক্ষে, আর Pathy = অনুভূতি।
+অর্থাৎ, কারও প্রতি বিরূপ অনুভূতি।","তীব্র অপছন্দ, বিরাগ, বিদ্বেষ।","Aversion, Hostility, Strong dislike",—
+21,Apathy,"A + PATHOS
+A মানে ছাড়া, PATHOS মানে অনুভূতি। আগ্রহের অভাব।","উদাসীনতা, আগ্রহের অভাব","Indifference, Unconcern","Enthusiasm, Eagerness"
+22,Appease,"PEACE
+Appease শুনলে PEACE ভাবুন। রাগ কমিয়ে শান্তি ফেরানো।",রাগ বা অসন্তোষ শান্ত করা,"Pacify, Mollify","Provoke, Infuriate"
+23,Apprise,"A PRIZE
+A PRIZE জেতার খবর কাউকে জানানোই APPRISE।","জানানো, অবহিত করা","Inform, Notify","Conceal, Misinform"
+24,Approbation,"APPLAUSE = APPROVAL
+APPROBATION আর APPROVAL দুটোতেই APPRO। অর্থ সায়।","অনুমোদন, প্রশংসা","Approval, Commendation","Disapproval, Censure"
+25,Appropriate,"MAKE IT MINE
+অন্যের কিছু নিজের ব্যবহারের জন্য নিয়ে নেওয়া।",নিজের ব্যবহারের জন্য দখলে নেওয়া,"Seize, Commandeer","Return, Relinquish"
+26,Arduous,"ARDUUS = STEEP
+খাড়া ঢাল বেয়ে ওঠার কথা ভাবুন। কাজটা কষ্টসাধ্য।","শ্রমসাধ্য, কষ্টসাধ্য","Strenuous, Laborious","Easy, Effortless"
+27,Artless,"NO ART OF DECEPTION
+ছলচাতুরীর ART নেই। তাই কথা সোজাসাপটা।","অকপট, সরল, ছলনাহীন","Candid, Guileless","Deceitful, Crafty"
+28,Ascetic,"A SET OF RULES
+নিজের কড়া নিয়ম মেনে ভোগবিলাস ছেড়ে থাকা।","সংযমী, ভোগবিলাস ত্যাগী","Abstinent, Spartan","Indulgent, Hedonistic"
+29,Assiduous,"STICK WITH IT
+যত্ন নিয়ে ধৈর্য ধরে কাজ চালিয়ে যান।","অধ্যবসায়ী, যত্নবান ও পরিশ্রমী","Diligent, Industrious","Negligent, Lazy"
+30,Assuage,"MASSAGE TO ASSUAGE
+মালিশে ব্যথা যেমন কমে, সান্ত্বনায় ভয়ও তেমন কমে।",ব্যথা বা অস্বস্তি প্রশমিত করা,"Soothe, Relieve","Aggravate, Intensify"
+31,Attenuate,"TURN IT DOWN
+ভলিউম কমানোর মতো কোনো কিছুর তীব্রতা কমানো।","তীব্রতা কমানো, দুর্বল করা","Weaken, Diminish","Strengthen, Amplify"
+32,Audacious,"AUDAX = BOLD
+AUDAX মানে সাহসী। বড় ঝুঁকি নিতেও পিছপা নয়।","দুঃসাহসী, ঝুঁকি নিতে সাহসী","Bold, Daring","Timid, Cautious"
+33,Austere,"A-STEER AWAY
+বিলাসিতা থেকে মুখ ফেরান। যা থাকে তা সাদামাটা।","আড়ম্বরহীন, সাদামাটা","Spartan, Unadorned","Ornate, Luxurious"
+34,Autonomous,"AUTO + NOMOS
+AUTO মানে নিজে, NOMOS মানে নিয়ম। নিজের নিয়মে চলা।","স্বশাসিত, সিদ্ধান্ত নিতে স্বাধীন","Independent, Self-governing","Dependent, Subordinate"
+35,Aver,"VERUS = TRUE
+VERIFY-এর VER মনে করুন। সত্য বলে দৃঢ়ভাবে দাবি করা।",দৃঢ়ভাবে সত্য বলে দাবি করা,"Assert, Affirm","Deny, Retract"
+36,Banal,"SAME OLD
+সেই পুরোনো কথা বারবার। নতুনত্ব নেই।","গতানুগতিক, মৌলিকতাহীন","Trite, Commonplace","Original, Fresh"
+37,Belie,"BE + LIE
+বাইরে ফিটফাট, ভেতরে সদরঘাট। বাইরেটা ভুল ধারণা দেয়।","ভুল ধারণা দেওয়া, প্রকৃত অবস্থা আড়াল করা","Mask, Misrepresent","Reveal, Confirm"
+38,Beneficent,"BENEFIT
+BENEFIT মানে উপকার। পরোপকারী মানুষ অন্যের উপকার করে।","পরোপকারী, হিতকারী","Charitable, Benevolent","Uncharitable, Malevolent"
+39,Bolster,"BOLT
+নাট-বল্টু দিয়ে দুর্বল কিছু মজবুত করার কথা ভাবুন।","ঠেক দিয়ে মজবুত করা, শক্তিশালী করা","Reinforce, Buttress","Weaken, Undermine"
+40,Bombastic,"BOMBS & FIRECRACKERS
+পটকার আওয়াজ বড়। ফাঁপা কথায়ও আড়ম্বর বেশি।","আড়ম্বরপূর্ণ, ফুলিয়ে-ফাঁপিয়ে বলা","Pompous, Pretentious","Understated, Plainspoken"
+41,Boorish,"BOAR + ISH
+বুনো শূকরের মতো রুক্ষ আচরণ ভাবুন।","অভদ্র, শিষ্টাচারহীন","Rude, Uncouth","Polite, Courteous"
+42,Burgeon,"BUDS BURST
+কুঁড়ি ফেটে গাছ যেমন হু হু করে বাড়ে।","দ্রুত বেড়ে ওঠা, দ্রুত বিস্তার লাভ করা","Flourish, Proliferate","Wither, Dwindle"
+43,Burnish,"BUFF TO SHINE
+ঘষে মসৃণ করে ঝকঝকে করে তোলা।",ঘষে চকচকে করা,"Polish, Buff","Tarnish, Dull"
+44,Buttress,"BRACE IT
+পাশ থেকে ঠেকনা দিয়ে মজবুত করে ধরুন।","ঠেকনা দেওয়া, মজবুত করা; ঠেকনা","Brace, Reinforce","Weaken, Undermine"
+45,Capricious,"CAPRICE = WHIM
+WHIM মানে হঠাৎ খেয়াল। কথায় কথায় সিদ্ধান্ত বদলায়।","খামখেয়ালি, হঠাৎ মত পাল্টায় এমন","Fickle, Mercurial","Steady, Predictable"
+46,Castigation,"A HARSH SCOLDING
+ছোটখাটো বকা নয়, কড়া তিরস্কার।","কঠোর তিরস্কার, কঠোর শাস্তি","Censure, Rebuke","Praise, Commendation"
+47,Catalyst,"CHANGE MAKER
+যার প্রভাবে কোনো পরিবর্তন শুরু হয় বা গতি পায়।","অনুঘটক, পরিবর্তনের সূচনা ঘটায় যা","Spark, Trigger","Inhibitor, Deterrent"
+48,Caustic,"WORDS THAT BURN
+কথার ঝাঁজে মনে পোড়া লাগার মতো কষ্ট।","কটু, তীব্র বিদ্রূপাত্মক; ক্ষয়কারী","Biting, Mordant","Gentle, Complimentary"
+49,Chicanery,"CHICANE = TRICK
+চালাকি করে অন্যকে ভুল পথে নেওয়া।","ধূর্ত ছলচাতুরি, প্রতারণা","Trickery, Duplicity","Honesty, Integrity"
+50,Coagulate,"CO = TOGETHER
+কণা একসঙ্গে জড়ো হয়ে জমাট বাঁধে।","জমাট বাঁধা, ঘন হয়ে যাওয়া","Clot, Congeal","Liquefy, Dissolve"
+51,Coda,"FINAL NOTES
+গানের শেষে যে অংশটি পুরো সুরের ইতি টানে।",সংগীত বা সাহিত্যকর্মের সমাপ্তি অংশ,"Finale, Epilogue","Prelude, Prologue"
+52,Cogent,"LOGIC COMPELS
+এমন স্পষ্ট যুক্তি, যা সহজেই বিশ্বাস জোগায়।","স্পষ্ট ও যুক্তিসংগত, বিশ্বাসযোগ্য","Compelling, Persuasive","Unconvincing, Weak"
+53,Commensurate,"SAME MEASURE
+একটির মাত্রার সঙ্গে অন্যটির মাত্রা মানানসই।","সমানুপাতিক, মাত্রার সঙ্গে সামঞ্জস্যপূর্ণ","Proportional, Equivalent","Disproportionate, Unequal"
+54,Compendium,"COMPACT DIGEST
+অনেক তথ্যের দরকারি সার এক জায়গায়।",বিষয়ভিত্তিক সংক্ষিপ্ত সংকলন,"Digest, Compilation","Elaboration, Expansion"
+55,Complaisant,"PLEASE OTHERS
+অন্যকে খুশি করতে তাদের অনুরোধে সহজে সায় দেওয়া।","অন্যকে খুশি করতে আগ্রহী, সদা তৎপর","Obliging, Accommodating","Disobliging, Uncooperative"
+56,Compliant,"COMPLY WITH RULES
+যা নিয়মে বলা আছে, তা মেনে চলা।","নিয়ম মেনে চলে এমন, বাধ্য","Obedient, Conforming","Defiant, Disobedient"
+57,Conciliatory,"BRING TOGETHER
+বিরোধী দুই পক্ষকে আবার কাছাকাছি আনার চেষ্টা।",বিরোধ মেটাতে বা মনোমালিন্য কমাতে চায় এমন,"Appeasing, Placatory","Hostile, Antagonistic"
+58,Condone,"LOOK THE OTHER WAY
+ভুল দেখেও দেখিনি এমন ভান করা।",অন্যায় জেনেও উপেক্ষা করা বা মেনে নেওয়া,"Overlook, Excuse","Condemn, Censure"
+59,Confound,"CONFUSED + DUMBFOUNDED
+সব গুলিয়ে গিয়ে মাথা কাজ না করার মতো অবস্থা।","বিভ্রান্ত করা, হতবুদ্ধি করে দেওয়া","Bewilder, Baffle","Clarify, Enlighten"
+60,Connoisseur,"A KNOWING NOSE
+অভিজ্ঞ চোখ, কান বা জিহ্বা দিয়ে মান চিনতে পারেন যিনি।","রুচিবিচারে দক্ষ সমঝদার, বিশেষজ্ঞ","Expert, Specialist","Novice, Amateur"
+61,Contention,"A POINT TO CONTEST
+যে বিষয় নিয়ে তর্ক বা বিরোধ তৈরি হয়।","বিরোধ, বিতর্ক; যুক্তিতে উত্থাপিত দাবি","Dispute, Disagreement","Agreement, Harmony"
+62,Contentious,"CONTEST + IOUS
+সব কথায় CONTEST করে, অর্থাৎ তর্ক জুড়ে দেয়।","তর্কপ্রিয়, বিতর্ক সৃষ্টি করে এমন","Quarrelsome, Combative","Agreeable, Peaceable"
+63,Contrite,"CRUSHED BY GUILT
+নিজের ভুল বুঝে মনটা অনুশোচনায় ভেঙে যায়।","অনুতপ্ত, নিজের ভুলের জন্য গভীর দুঃখিত","Remorseful, Repentant","Unrepentant, Defiant"
+64,Conundrum,"A BRAIN TEASER
+এমন ধাঁধা, যার সহজ উত্তর খুঁজে পাওয়া কঠিন।","ধাঁধা, জটিল বা দুর্বোধ্য সমস্যা","Puzzle, Enigma","Solution, Resolution"
+65,Converge,"COME TO ONE POINT
+বিভিন্ন দিক থেকে এসে এক জায়গায় মেশা।",একই বিন্দুর দিকে এগিয়ে মিলিত হওয়া,"Meet, Merge","Diverge, Disperse"
+66,Convoluted,"COILED AND COMPLICATED
+জট পাকানো তারের মতো সহজ কিছু জটিল হয়ে যাওয়া।","জট পাকানো, অতিরিক্ত জটিল","Twisted, Intricate","Straight, Simple"
+67,Craven,"NOT BRAVE
+ভয়ের কাছে সহজেই হার মানে।","অত্যন্ত ভীতু, কাপুরুষোচিত","Cowardly, Timorous","Brave, Intrepid"
+68,Daunt,"DON'T DARE
+এত ভয় লাগল যে সাহসটাই কমে গেল।","ভয় দেখিয়ে নিরুৎসাহিত করা, দমিয়ে দেওয়া","Intimidate, Discourage","Encourage, Embolden"
+69,Decorum,"BEHAVIOR THAT FITS
+যে পরিবেশে যেমন মানায়, তেমন আচরণ করা।","শোভন আচরণ, যথাযথ শিষ্টাচার","Propriety, Etiquette","Impropriety, Rudeness"
+70,Default,"DUE BUT NOT DONE
+যা সময়মতো দেওয়ার কথা ছিল, তা দেওয়া হয়নি।",দায়িত্ব বা প্রতিশ্রুতি পালনে ব্যর্থতা,"Nonpayment, Failure","Payment, Fulfillment"
+71,Deference,"DEFER WITH RESPECT
+সম্মান দেখিয়ে অন্যের ইচ্ছা বা সুবিধাকে আগে রাখা।",অন্যের প্রতি শ্রদ্ধাশীল সম্মান,"Respect, Reverence","Disrespect, Contempt"
+72,Delineate,"DRAW THE LINE
+লাইন টেনে রূপরেখা স্পষ্ট করে তোলা।","রূপরেখা আঁকা, স্পষ্টভাবে বর্ণনা করা","Outline, Depict","Obscure, Misrepresent"
+73,Denigrate,"DENY + GREAT
+কারও গুণ অস্বীকার করে তাকে ছোট করে দেখানো।","হেয় করা, সুনাম নষ্ট করার চেষ্টা করা","Belittle, Disparage","Praise, Extol"
+74,Deride,"LAUGH AT
+কাউকে নিয়ে ঠাট্টা করে তাকে ছোট করা।","উপহাস করা, বিদ্রূপ করা","Mock, Ridicule","Praise, Respect"
+75,Derivative,"DERIVED FROM ANOTHER
+অন্যের ধারণা থেকে নিয়ে বানানো।","অন্যের অনুকরণে তৈরি, মৌলিক নয় এমন","Imitative, Unoriginal","Original, Innovative"
+76,Desiccate,"SICCUS = DRY
+আর্দ্রতা পুরো সরিয়ে শুকনো করে ফেলা।","সম্পূর্ণ শুকিয়ে ফেলা, আর্দ্রতা দূর করা","Dehydrate, Dry","Moisten, Hydrate"
+77,Desultory,"THIS, THEN THAT
+একটিতে মন না দিয়ে এলোমেলোভাবে অন্যটিতে যাওয়া।","এলোমেলো, লক্ষ্যহীন, অসংলগ্ন","Aimless, Haphazard","Focused, Methodical"
+78,Deterrent,"STOP BEFORE YOU START
+শুরুর আগেই যা দেখে বা ভেবে পিছিয়ে আসেন।",কোনো কাজ থেকে নিরুৎসাহিত করে যা,"Disincentive, Obstacle","Incentive, Encouragement"
+79,Diatribe,"WORDS THAT WEAR DOWN
+টানা কড়া কথায় শুনতে থাকা মানুষটিকে ক্লান্ত করে ফেলা।",দীর্ঘ তীব্র তিরস্কার বা আক্রমণাত্মক বক্তব্য,"Tirade, Harangue","Praise, Eulogy"
+80,Dichotomy,"DICHA = TWO
+এক বিষয়কে বিপরীত দুই ভাগে ভাগ করা।",দুটি বিপরীত অংশে বিভাজন,"Division, Bifurcation","Union, Integration"
+81,Diffidence,"DI + FIDENCE
+CONFIDENCE নেই। তাই নিজেকে প্রকাশে সংকোচ।","লজ্জাশীলতা, আত্মবিশ্বাসের অভাব","Shyness, Timidity","Confidence, Boldness"
+82,Diffuse,"POUR OUT AND SPREAD
+এক জায়গা থেকে বেরিয়ে চারদিকে ছড়িয়ে পড়ে।",চারদিকে ছড়িয়ে পড়া বা ছড়িয়ে দেওয়া,"Spread, Disperse","Concentrate, Contain"
+83,Digression,"STEP ASIDE
+মূল আলোচনার পথ ছেড়ে অন্যদিকে পা বাড়ানো।",মূল বিষয় ছেড়ে অন্য প্রসঙ্গে চলে যাওয়া,"Deviation, Aside","Focus, Adherence"
+84,Dirge,"A MOURNFUL SONG
+শোক বা গভীর দুঃখ প্রকাশের গান।","শোকগাথা, শোক প্রকাশের সংগীত","Lament, Requiem","Paean, Jubilation"
+85,Disabuse,"UNDO A FALSE BELIEF
+যে ভুল ধারণা ছিল, তা ভেঙে সত্যটা বোঝানো।","ভুল ধারণা দূর করা, ভ্রান্তি ভাঙানো","Undeceive, Enlighten","Mislead, Delude"
+86,Discerning,"NOTICE THE DETAILS
+ছোট পার্থক্য দেখেই আসল মান বা সত্য চিনতে পারেন।","সূক্ষ্ম পার্থক্য বুঝতে সক্ষম, বিচক্ষণ","Perceptive, Astute","Obtuse, Unobservant"
+87,Discordant,"DIS + CHORD
+CHORD মেলে না। সুর বা মত একসঙ্গে খাপ খায় না।","বেসুরো, পরস্পরের সঙ্গে অসংগত","Dissonant, Clashing","Harmonious, Melodious"
+88,Discredit,"LOSE CREDIBILITY
+প্রমাণে আস্থা কমে গেলে বিশ্বাসযোগ্যতা হারায়।","বিশ্বাসযোগ্যতা নষ্ট করা, ভিত্তিহীন প্রমাণ করা","Refute, Debunk","Validate, Corroborate"
+89,Discrepancy,"DOES NOT MATCH
+দুটি হিসাব, তথ্য বা মাপে মিল নেই।","অসংগতি, গরমিল বা অমিল","Mismatch, Inconsistency","Consistency, Agreement"
+90,Discrete,"EACH ONE SEPARATE
+একসঙ্গে মিশে নেই। প্রতিটি অংশ আলাদা।","পৃথক, স্বতন্ত্র, আলাদা আলাদা","Distinct, Separate","Connected, Continuous"
+91,Disingenuous,"NOT GENUINE
+মুখে সরল ভাব, ভেতরের উদ্দেশ্য পুরো সৎ নয়।","কপট, অকৃত্রিম সততার অভাব আছে এমন","Insincere, Deceitful","Candid, Sincere"
+92,Disinterested,"NO PERSONAL STAKE
+নিজের লাভক্ষতির স্বার্থ নেই। তাই বিচার নিরপেক্ষ।","নিরপেক্ষ, ব্যক্তিগত স্বার্থমুক্ত","Impartial, Unbiased","Biased, Partisan"
+93,Disjointed,"THE JOINTS ARE MISSING
+অংশ আছে, কিন্তু সেগুলোর মধ্যে ঠিক যোগসূত্র নেই।","অসংলগ্ন, বিচ্ছিন্ন, যোগসূত্রহীন","Incoherent, Fragmented","Coherent, Connected"
+94,Dismiss,"SEND THE IDEA AWAY
+প্রস্তাবটি আর বিবেচনায় না রেখে বাদ দেওয়া।","বিবেচনা থেকে বাদ দেওয়া, প্রত্যাখ্যান করা","Reject, Discard","Accept, Consider"
+95,Disparage,"MAKE IT SEEM SMALL
+কথা দিয়ে কারও গুণ বা মূল্য ছোট করে দেখানো।","তুচ্ছ করে কথা বলা, হেয় করা","Belittle, Denigrate","Praise, Compliment"
+96,Disparate,"DIS + PAR
+PAR মানে সমান। এখানে স্বভাবে বা ধরনে অমিল।","মৌলিকভাবে আলাদা, পরস্পর অসদৃশ","Dissimilar, Divergent","Similar, Homogeneous"
+97,Dissemble,"HIDE REAL FEELINGS
+বাইরের ভঙ্গিতে মনের আসল ভাবটি ঢেকে রাখা।",আসল অনুভূতি বা উদ্দেশ্য গোপন করা,"Conceal, Feign","Reveal, Disclose"
+98,Disseminate,"SCATTER THE SEEDS
+বীজ ছড়ানোর মতো তথ্য অনেকের কাছে ছড়িয়ে দেওয়া।","বিস্তৃতভাবে ছড়িয়ে দেওয়া, প্রচার করা","Circulate, Distribute","Gather, Suppress"
+99,Dissolution,"THE GROUP BREAKS UP
+একটি সংগঠন বা ব্যবস্থার অস্তিত্ব শেষ হয়ে যাওয়া।","বিলুপ্তি, ভেঙে যাওয়া, আনুষ্ঠানিক অবসান","Breakup, Termination","Formation, Union"
+100,Dissonance,"SOUNDS THAT CLASH
+একসঙ্গে বাজলেও সুরগুলো পরস্পরের সঙ্গে মেলে না।","বেসুরো বা সংঘাতপূর্ণ শব্দ, অসংগতি","Discord, Cacophony","Harmony, Consonance"
+101,Distend,"STRETCHED FROM INSIDE
+ভেতরের চাপে টানটান হয়ে চারদিকে ফুলে ওঠে।",ভেতরের চাপে ফুলে ওঠা বা ফোলানো,"Swell, Bloat","Shrink, Deflate"
+102,Distill,"KEEP ONLY THE ESSENCE
+বাড়তি অংশ বাদ দিয়ে শুধু আসল সারটুকু রাখা।","পাতন করে বিশুদ্ধ করা, নির্যাস বের করা","Purify, Refine","Adulterate, Contaminate"
+103,Diverge,"DIFFERENT DIRECTIONS
+DI মনে করায় DIFFERENT, পথ চলে ভিন্ন দিকে।","ভিন্ন ভিন্ন দিকে চলে যাওয়া, আলাদা পথ ধরা","Separate, Branch off","Converge, Merge"
+104,Divest,"VEST OFF = RIGHTS OFF
+ভেস্ট খুলে নেওয়ার মতো, অধিকারও সরিয়ে নেওয়া।","কেড়ে নেওয়া, অধিকার বা সম্পত্তি থেকে বঞ্চিত করা","Strip, Deprive","Bestow, Endow"
+105,Document,"DOC = WRITTEN PROOF
+DOC ফাইলে লিখিত প্রমাণ রাখলেই DOCUMENT।","লিখিত প্রমাণ দিয়ে সমর্থন করা, নথিবদ্ধ করা","Record, Substantiate","Falsify, Disprove"
+106,Dogmatic,"DOGMA = FIXED BELIEF
+নিজের মতকে অটল সত্য ভেবে এক চুলও নড়েন না।","গোঁড়া, নিজের মতকেই একমাত্র সত্য মনে করে এমন","Opinionated, Doctrinaire","Open-minded, Flexible"
+107,Dormant,"DORM = SLEEP
+ডরমিটারিতে ঘুমানোর মতো, আপাতত চুপচাপ ও নিষ্ক্রিয়।","সুপ্ত, নিষ্ক্রিয়, আপাতত ঘুমন্ত","Inactive, Latent","Active, Awake"
+108,Dupe,"DECEIVE A DUDE
+একজন DUDE-কে ঠকিয়ে বোকা বানানোই DUPE।","বোকা বানিয়ে ঠকানো, প্রতারণা করা","Deceive, Hoodwink","Enlighten, Disabuse"
+109,Ebullient,"BOILING OVER WITH JOY
+আনন্দ যেন ফুটন্ত দুধের মতো উথলে পড়ছে।","উচ্ছ্বসিত, প্রাণোচ্ছল উৎসাহে ভরপুর","Exuberant, Buoyant","Morose, Despondent"
+110,Eclectic,"COLLECT + SELECT
+নানা উৎস থেকে COLLECT, পছন্দেরগুলো SELECT।","নানা উৎস থেকে বেছে নেওয়া, বহুমুখী","Diverse, Wide-ranging","Uniform, Narrow"
+112,Effrontery,"A SHAMELESS FRONT
+লজ্জা ছাড়া মুখ সামনে এনে বেয়াদবি করা।","নির্লজ্জ ধৃষ্টতা, বেহায়া স্পর্ধা","Audacity, Impudence","Modesty, Timidity"
+113,Elegy,"A POEM OF GRIEF
+হারানো কিছুর জন্য শোক জানিয়ে লেখা কবিতা।","শোকগাথা, হারানো কিছুর জন্য বিলাপ-কবিতা","Lament, Threnody","Paean, Celebration"
+114,Elicit,"LURE IT OUT
+কৌশলে ভেতরের কথা বাইরে টেনে আনা।","কৌশলে বা প্রশ্ন করে বের করে আনা, আদায় করা","Draw out, Evoke","Suppress, Stifle"
+115,Embellish,"EM + BEL = BEAUTIFY
+সুন্দর দেখাতে বাড়তি সাজ বা কাল্পনিক রং যোগ করা।","রং চড়িয়ে বলা, কাল্পনিক বিবরণে অলংকৃত করা","Exaggerate, Embroider","Simplify, Understate"
+116,Empirical,"EMPEIRIA = EXPERIENCE
+নিজ চোখে দেখে ও পরীক্ষা করে পাওয়া প্রমাণ।","পর্যবেক্ষণ বা পরীক্ষালব্ধ, অভিজ্ঞতাভিত্তিক","Observed, Experimental","Theoretical, Speculative"
+117,Emulate,"IMITATE TO MATCH
+শুধু নকল নয়, সমান বা আরও ভালো হওয়ার চেষ্টা।",সমান হতে বা ছাড়িয়ে যেতে অনুকরণ করা,"Imitate, Rival","Ignore, Disregard"
+118,Endemic,"EN = IN, DEMOS = PEOPLE
+নির্দিষ্ট এলাকার মানুষের মাঝেই নিয়মিত বিরাজ করে।",নির্দিষ্ট অঞ্চল বা গোষ্ঠীতে স্থায়ীভাবে বিরাজমান,"Native, Local","Foreign, Exotic"
+119,Enervate,"NERVE + ATE, NOT ENERGIZE
+কেউ যেন সব নার্ভ খেয়ে ফেলেছে, শক্তি শেষ।","শক্তি নিঃশেষ করা, দুর্বল করে ফেলা","Exhaust, Debilitate","Invigorate, Energize"
+120,Engender,"ENGENDER = GENERATE
+জেনারেট-এর মতো, নতুন কিছুর জন্ম দেওয়া।","জন্ম দেওয়া, সৃষ্টি বা উদ্রেক করা","Generate, Breed","Quell, Extinguish"
+121,Enhance,"ENHANCE = UPGRADE
+Upgrade করলে মান বাড়ে।",উন্নত করা; মান বা সৌন্দর্য বাড়ানো,"Improve, Augment","Impair, Diminish"
+122,Ephemeral,"ONE DAY, THEN GONE
+Word cue: hemera = day; এক দিনের মতো ক্ষণস্থায়ী।",ক্ষণস্থায়ী; অল্প সময় থাকে এমন,"Fleeting, Transient","Permanent, Lasting"
+123,Equanimity,"EQUAL MIND
+Equi + animus: ঝড়েও মন থাকে স্থির।",কঠিন অবস্থাতেও মানসিক স্থিরতা,"Composure, Serenity","Agitation, Anxiety"
+124,Equivocate,"TWO VOICES, NO CLEAR ANSWER
+Equi + vox: এক কথায় দুই অর্থ, উত্তর অস্পষ্ট।",অস্পষ্ট ভাষায় স্পষ্ট উত্তর এড়ানো,"Hedge, Prevaricate","Clarify, Be direct"
+125,Erudite,"E + RUDIS = OUT OF RAW
+শিক্ষা কাঁচা মনকে পরিণত করে; erudite = বিদ্বান।",গভীর জ্ঞানসম্পন্ন; বিদ্বান,"Learned, Scholarly","Ignorant, Uneducated"
+126,Esoteric,"INNER CIRCLE ONLY
+Esotero = ভেতরে; বোঝে শুধু ভেতরের কয়েকজন।",অল্প কয়েকজনের বোধগম্য; গূঢ়,"Arcane, Abstruse","Accessible, Commonplace"
+127,Eulogy,"EU = GOOD, LOGY = WORDS
+ভালো কথা বলে বিদায়: স্মৃতির প্রশংসা।",প্রশংসামূলক স্মৃতিবক্তব্য,"Tribute, Encomium","Criticism, Condemnation"
+128,Euphemism,"EU = GOOD, PHEME = SPEECH
+কঠিন সত্যকে নরম ভাষায় বলা।",কঠিন কথার কোমল বা ভদ্র বিকল্প,"Soft term, Polite term","Dysphemism, Harsh term"
+129,Exacerbate,"ACER = SHARP, MAKE WORSE
+Acerbic-এর মতো তীব্র; সমস্যা আরও বাড়ায়।",আরও খারাপ বা তীব্র করা,"Aggravate, Worsen","Alleviate, Soothe"
+130,Exculpate,"EX + CULPA = FAULT OUT
+Ex = বের; culpa = দোষ; দোষমুক্ত করা।",দোষ বা অভিযোগ থেকে মুক্ত করা,"Exonerate, Absolve","Incriminate, Blame"
+131,Exigency,"EXIGENCY? EKSHUNI!
+এক্ষুনি চাই! যে প্রয়োজন দেরি মানে না।",জরুরি প্রয়োজন; তৎক্ষণাৎ করণীয়,"Emergency, Urgency","Calm, Normality"
+132,Extrapolation,"EXTRA = BEYOND THE DATA
+জানা তথ্যের ধারা টেনে বাইরের অনুমান।",জানা তথ্যের বাইরে প্রসারিত অনুমান,"Projection, Inference","Interpolation, Observation"
+133,Facetious,"SERIOUS MOMENT, JOKING FACE
+গম্ভীর সময়েও ঠাট্টার মুখ: facetious।",গুরুগম্ভীর বিষয়েও ঠাট্টাপূর্ণ,"Flippant, Jocular","Serious, Solemn"
+134,Facilitate,"FACILE = EASY
+Facile = সহজ; facilitate = সহজ করে দেওয়া।",সহজতর করা; কাজে সহায়তা করা,"Ease, Assist","Impede, Hinder"
+135,Fallacious,"FALLACY + IOUS
+Fallacy = ভুল যুক্তি; fallacious = সেই ভুলে ভরা।",ভুল যুক্তিভিত্তিক; যুক্তিহীন,"Unsound, Illogical","Sound, Valid"
+136,Fatuous,"FATUUS = FOOLISH
+Fatuus মানে বোকা; নিজের বুদ্ধিতে খুব খুশি!",আত্মতুষ্ট অথচ নির্বোধ,"Foolish, Inane","Sensible, Wise"
+137,Fawning,"FAWN = FLATTER
+Fawn করা মানে খুশি করতে তোষামোদ করা।",তোষামোদপূর্ণ; অতিরিক্ত প্রশংসাকারী,"Obsequious, Sycophantic","Critical, Defiant"
+138,Felicitous,"FELICITOUS = FITS PERFECTLY
+ঠিক সময়ে ঠিক কথা: একদম মানানসই।",যথাযথ ও সুন্দরভাবে মানানসই,"Apt, Well-chosen","Inapt, Inappropriate"
+139,Fervor,"FERVOR = FIERY FEELING
+মনের আগুনের মতো প্রবল উৎসাহ।",প্রবল উৎসাহ; আবেগের তীব্রতা,"Zeal, Passion","Apathy, Indifference"
+140,Flag,"FLAG DROOPS, ENERGY DROPS
+পতাকার মতো নেতিয়ে পড়া: শক্তি কমে যায়।",শক্তি বা উৎসাহ কমে যাওয়া,"Weaken, Wane","Strengthen, Revive"
+141,Fledgling,"YOUNG BIRD, NEW BEGINNER
+সদ্য উড়তে শেখা পাখির মতোই fledgling একেবারে নবীন।",নবীন বা অনভিজ্ঞ ব্যক্তি,"Novice, Neophyte","Veteran, Expert"
+142,Flout,"FOUL OUT? FLOUT THE RULE
+নিয়ম ভেঙে তাকে প্রকাশ্যে অবজ্ঞা করাই flout।",প্রকাশ্যে অমান্য বা অবজ্ঞা করা,"Defy, Disregard","Obey, Observe"
+143,Foment,"FOMENT STIRS TROUBLE
+সমস্যা নাড়িয়ে উসকে দিলেই তা foment করা হয়।",অশান্তি বা সমস্যা উসকে দেওয়া,"Incite, Instigate","Quell, Suppress"
+144,Forestall,"FORE + STALL = STOP BEFORE
+ঘটনার আগেই বাধা দিয়ে ঠেকানো হলো forestall।",আগাম ব্যবস্থা নিয়ে প্রতিহত করা,"Preempt, Prevent","Allow, Permit"
+145,Frugality,"FRUGALITY SAVES, NOT WASTES
+হিসাবি খরচ আর কম অপচয়ই frugality।",মিতব্যয়িতা; অপচয় এড়িয়ে চলা,"Thrift, Economy","Extravagance, Wastefulness"
+146,Futile,"FUTILE BEARS NO FRUIT
+যে চেষ্টায় কোনো ফল আসে না, সেটিই futile।",নিষ্ফল; কোনো ফল দেবে না এমন,"Fruitless, Ineffective","Effective, Productive"
+147,Gainsay,"AGAINST + SAY = DENY
+কোনো কথার বিরুদ্ধে বলে অস্বীকার করাই gainsay।",অস্বীকার বা বিরোধিতা করা,"Contradict, Dispute","Affirm, Corroborate"
+148,Garrulous,"GARRULOUS = ENDLESS CHATTER
+যে একটানা অতিরিক্ত কথা বলে, সে garrulous।",অতিরিক্ত বাচাল,"Loquacious, Talkative","Taciturn, Reticent"
+149,Goad,"GOAD = PROD INTO ACTION
+খোঁচা দিয়ে কাজে তাড়ানো বা উসকানো হলো goad।",খোঁচা দিয়ে বা উসকে কাজে লাগানো,"Prod, Spur","Deter, Dissuade"
+150,Gouge,"GAUGE THE PRICE, GOUGE SAYS OUCH
+দামের নামে অতিরিক্ত টাকা আদায় করাই gouge।",সুযোগ নিয়ে অত্যধিক দাম আদায় করা,"Overcharge, Fleece","Undercharge, Discount"
+151,Grandiloquent,"GRAND + LOQUI = GRAND SPEECH
+গালভরা আড়ম্বরপূর্ণ ভাষাই grandiloquent।",বাগাড়ম্বরপূর্ণ; গালভরা ভাষার,"Bombastic, Pretentious","Plainspoken, Unpretentious"
+152,Gregarious,"GREG MEANS FLOCK, GROUP-LOVING
+যে সবার সঙ্গে মিশতে ভালোবাসে, সে gregarious।",মিশুক; সঙ্গপ্রিয়,"Sociable, Outgoing","Reclusive, Unsociable"
+153,Guileless,"GUILE + LESS = WITHOUT TRICKS
+guile মানে ছল; guileless মানে একেবারে ছলহীন।",ছলনাহীন; সরল ও আন্তরিক,"Candid, Ingenuous","Deceitful, Guileful"
+154,Gullible,"GULLIBLE GULPS EVERY STORY
+যে যাচাই না করে সব কথা বিশ্বাস করে, সে gullible।",অতিবিশ্বাসী; সহজে প্রতারিত হয় এমন,"Credulous, Naive","Skeptical, Astute"
+155,Harangue,"HARANGUE = ONE LONG ANGRY SPEECH
+একটানা তীব্র রাগের বক্তৃতাই harangue।","দীর্ঘ, তীব্র আক্রমণাত্মক বক্তৃতা","Tirade, Diatribe","Panegyric, Encomium"
+156,Homogeneous,"HOMOS + GENOS = SAME KIND
+একই kind-এর সব অংশ একরকম হলে homogeneous।",সমজাতীয়; সর্বত্র একরূপ,"Uniform, Consistent","Heterogeneous, Diverse"
+157,Hyperbole,"HYPER MEANS OVER, HYPERBOLE OVERSTATES
+সত্যকে অনেক বাড়িয়ে বলাই hyperbole।",অতিশয়োক্তি; ইচ্ছাকৃত অতিরঞ্জন,"Exaggeration, Overstatement","Understatement, Meiosis"
+158,Iconoclastic,"ICON-BREAKER CHALLENGES TRADITION
+প্রচলিত প্রথাকে চ্যালেঞ্জ করাই iconoclastic।",প্রথাভাঙা; প্রতিষ্ঠিত বিশ্বাসবিরোধী,"Unorthodox, Nonconformist","Orthodox, Traditional"
+159,Idolatry,"IDOLATRY PUTS SOMEONE ON A PEDESTAL
+কাউকে idol বানিয়ে অন্ধভক্তি করাই idolatry।",অন্ধভক্তি; অতিরিক্ত পূজা বা মুগ্ধতা,"Adoration, Adulation","Contempt, Disdain"
+160,Immutable,"IM + MUTATE = CANNOT CHANGE
+যা mutate বা বদলায় না, সেটিই immutable।",অপরিবর্তনীয়; বদলানো যায় না এমন,"Invariable, Unalterable","Mutable, Alterable"
+161,Impair,"A BAD PAIR CAN IMPAIR
+এক জোড়ার একটি নষ্ট হলে পুরো pair-এর কাজ impaired হয়।",ক্ষতি করে কার্যক্ষমতা বা মান কমানো,"Damage, Weaken","Improve, Strengthen"
+162,Impassive,"PASSION OFF, IMPASSIVE ON
+passion বা আবেগ মুখে একেবারেই দেখা না গেলে মুখটি impassive।",নির্বিকার; আবেগ প্রকাশ করে না এমন,"Unemotional, Expressionless","Expressive, Emotional"
+163,Impede,"IMPEDE TIES UP YOUR FEET
+পা আটকে দিলে যেমন এগোনো যায় না, impede-ও অগ্রগতি আটকে দেয়।",বাধা দিয়ে অগ্রগতি ব্যাহত করা,"Hinder, Obstruct","Facilitate, Expedite"
+164,Impermeable,"IMPERMEABLE LETS NOTHING THROUGH
+যার ভেতর দিয়ে পানি বা অন্য পদার্থ যেতে পারে না, সেটি impermeable।",পানি বা অন্য পদার্থ ভেদ করতে পারে না এমন,"Waterproof, Impenetrable","Permeable, Porous"
+165,Imperturbable,"IM + PERTURB + ABLE = CANNOT BE DISTURBED
+যাকে perturb বা বিচলিত করা যায় না, সে imperturbable।",সহজে বিচলিত হয় না এমন; অবিচল শান্ত,"Unflappable, Composed","Agitated, Nervous"
+166,Impervious,"NOTHING GETS THROUGH TO YOU
+কথা, চাপ বা প্রভাব ভেতরে ঢুকে কাজ না করলে আপনি impervious।",কোনো কিছুর প্রভাবে নড়ে না এমন; প্রভাবমুক্ত,"Immune, Resistant","Susceptible, Vulnerable"
+167,Implacable,"IMPLACABLE = CANNOT BE PLACATED
+যাকে placate বা শান্ত করা যায় না, সে implacable।",শান্ত বা তুষ্ট করা যায় না এমন; অনমনীয়,"Unappeasable, Relentless","Placable, Forgiving"
+168,Implicit,"IMPLICIT = IMPLIED, NOT SPOKEN
+কথাটি বলা হয়নি, তবু ইঙ্গিতে implied—এটাই implicit।",ঊহ্য; সরাসরি না বলেও বোঝা যায় এমন,"Tacit, Implied","Explicit, Stated"
+169,Implode,"EXPLODE OUT, IMPLODE IN
+explode বাইরে ছড়ায়; implode ভেতরের দিকে ধসে পড়ে।",ভেতরের দিকে ধসে বা ফেটে পড়া,"Collapse, Cave in","Explode, Expand"
+170,Inadvertently,"WITHOUT INTENT, INADVERTENTLY
+কাজটির পেছনে intent বা ইচ্ছা ছিল না—তাই তা inadvertently হয়েছে।",অনিচ্ছাকৃতভাবে; ভুলবশত,"Accidentally, Unwittingly","Deliberately, Intentionally"
+171,Inchoate,"INCHOATE = ONLY AN INCH STARTED
+কাজটা মাত্র এক inch এগিয়েছে, এখনো পুরো গড়ে ওঠেনি—তাই inchoate।",মাত্র শুরু হওয়া; অপরিপক্ব; প্রাথমিক,"Nascent, Rudimentary","Mature, Developed"
+172,Incongruity,"INCONGRUITY = THINGS DON'T FIT
+যেগুলো একসঙ্গে মানায় না, সেই বেমানান অবস্থাই incongruity।",অসঙ্গতি; বেমানান ভাব,"Incompatibility, Mismatch","Congruity, Harmony"
+173,Inconsequential,"NO CONSEQUENCE, SO INCONSEQUENTIAL
+যার consequence বা ফলের কোনো গুরুত্ব নেই, তা inconsequential।",তুচ্ছ; গুরুত্বহীন; অকিঞ্চিৎকর,"Trivial, Insignificant","Significant, Momentous"
+174,Incorporate,"INCORPORATE IT INTO THE WHOLE
+কোনো অংশকে বড় whole-এর ভেতরে মিলিয়ে নিলে incorporate করা হয়।",অন্তর্ভুক্ত করা; বৃহত্তর সমগ্রে যুক্ত করা,"Integrate, Assimilate","Exclude, Separate"
+175,Indeterminate,"NOT DETERMINED, INDETERMINATE
+যা এখনও determined বা নির্ধারিত নয়, তা indeterminate।",অনির্দিষ্ট; অনির্নীত; অনিশ্চিত,"Indefinite, Uncertain","Definite, Certain"
+176,Indigence,"INDIGENCE = EMPTY POCKETS
+চরম দারিদ্র্যে পকেট একেবারে খালি—সেই নিঃস্ব অবস্থাই indigence।",চরম দারিদ্র্য; নিঃস্ব অবস্থা,"Penury, Destitution","Affluence, Opulence"
+177,Indolent,"INDOLENT STAYS IN THE DOLNA
+কাজ না করে dolna-তে পড়ে থাকা অলস মানুষটি indolent।",অলস; শ্রমবিমুখ,"Slothful, Inactive","Industrious, Diligent"
+178,Inert,"INERT GAS JUST SITS
+inert gas সহজে react করে না; inert মানে নিষ্ক্রিয় বা অচল।",নিষ্ক্রিয়; জড়; গতিহীন,"Inactive, Motionless","Active, Dynamic"
+179,Ingenuous,"INGENUOUS SOUNDS GENUINELY OPEN
+ছলনাহীন ও খোলামেলা মানুষ ingenuous; ingenious নয়।",সরল; অকপট; ছলনাহীন,"Candid, Guileless","Deceitful, Disingenuous"
+180,Inherent,"IN + HERE = ALREADY INSIDE
+গুণটা বাইরে থেকে নয়, in here—ভেতরেই সহজাতভাবে আছে, তাই inherent।",সহজাত; অন্তর্নিহিত; মজ্জাগত,"Intrinsic, Innate","Extrinsic, Acquired"
+181,Innocuous,"IN + NOCUUS = NOT HARMFUL
+Innocent-এর সঙ্গী: ক্ষতি করে না।",ক্ষতিকর নয়; নিরীহ,"Harmless, Benign","Harmful, Dangerous"
+182,Insensible,"NO SENSE OF IT
+কিছুই টের পায় না; সাড়াও নেই।",টের পায় না এমন; সাড়াহীন,"Unaware, Unresponsive","Aware, Responsive"
+183,Insinuate,"HINT, DON'T STATE
+সরাসরি না বলে ইশারায় কথাটা বোঝানো।",ইঙ্গিতে বুঝিয়ে দেওয়া,"Hint, Imply","Declare, Announce"
+184,Insipid,"NO TASTE IN A SIP
+In + sapidus: এক চুমুকেও স্বাদ নেই!",স্বাদহীন; নিরস,"Bland, Tasteless","Tasty, Flavourful"
+185,Insularity,"ISLAND MIND
+Insula = দ্বীপ; মনও নিজের গণ্ডিতে বন্দি।",সংকীর্ণমনা ভাব; গণ্ডিবদ্ধতা,"Parochialism, Narrowness","Openness, Tolerance"
+186,Intractable,"HARD TO HANDLE
+কথা শুনবে না, সামলানোও কঠিন।",সহজে বশে আনা যায় না এমন,"Stubborn, Unmanageable","Docile, Manageable"
+187,Intransigence,"NO COMPROMISE
+Word cue: নড়ব না, একটুও আপস করব না!",আপস করতে অস্বীকৃতি; অনমনীয়তা,"Rigidity, Obstinacy","Flexibility, Compromise"
+188,Inundate,"IN + UNDA = WAVES IN
+Unda = ঢেউ; ঢেউয়ের মতো এসে ভাসায়।",প্লাবিত করা; ভাসিয়ে দেওয়া,"Flood, Deluge","Drain, Empty"
+189,Inured,"I'M USED TO IT
+বারবার সহ্য করে এখন আর গায়ে লাগে না।",কষ্ট বা অস্বস্তিতে অভ্যস্ত,"Hardened, Accustomed","Sensitive, Unaccustomed"
+190,Invective,"WORDS CARRIED AGAINST YOU
+Word root: কারও বিরুদ্ধে ছোড়া আক্রমণাত্মক কথা।",তীব্র গালিগালাজ; কটূক্তি,"Abuse, Tirade","Praise, Commendation"
+191,Irascible,"IRA = ANGER
+Ira বা ire মানে রাগ; ফিউজ খুব ছোট!",অল্পতেই রেগে যায় এমন; রগচটা,"Irritable, Testy","Calm, Patient"
+192,Irresolute,"IR + RESOLUTE = NOT FIRM
+সিদ্ধান্তে শক্ত নয়; এদিক না ওদিক ভাবছে।",সিদ্ধান্তহীন; দ্বিধাগ্রস্ত,"Indecisive, Hesitant","Decisive, Resolute"
+193,Itinerary,"ITER = JOURNEY
+যাত্রার আগে লিখিত ছক: কোথায়, কখন যাব।",ভ্রমণের পরিকল্পিত পথ ও সূচি,"Travel plan, Schedule","Wandering, Improvisation"
+194,Laconic,"LACK OF TALK
+Word trick: কথা কম, বক্তব্য ঠিক।",অল্প কথায় সংক্ষিপ্ত ও স্পষ্ট,"Concise, Terse","Verbose, Wordy"
+195,Lassitude,"LASSI, THEN LASSITUDE
+Word trick: লাচ্ছির পর ঢুলুনি—ক্লান্তির কিউ।",অবসন্নতা; ক্লান্তিবোধ,"Fatigue, Weariness","Energy, Vitality"
+196,Latent,"LATENT = TALENT LATER
+অক্ষরের খেলা: talent আছে, প্রকাশ পাবে later।",সুপ্ত; এখনও প্রকাশ পায়নি এমন,"Dormant, Hidden","Manifest, Active"
+197,Laud,"LAUD = LOUD APPLAUSE
+Laud শুনে loud applause মনে রাখো: প্রশংসা।",উচ্চ প্রশংসা করা,"Extol, Commend","Condemn, Criticize"
+198,Lethargic,"LEP THEKE UTHI NA
+Word trick: লেপ থেকে উঠি না—শক্তিই নেই!",শক্তিহীন ও ঢুলুঢুলু; অবসন্ন,"Sluggish, Drowsy","Energetic, Alert"
+199,Levee,"RAISED BANK, RIVER BARRIER
+নদীর পাশে উঁচু বাঁধ; জল গ্রামে ঢুকতে দেয় না।",নদীর বন্যা ঠেকানোর উঁচু বাঁধ,"Embankment, Dyke","Breach, Channel"
+200,Levity,"LEVITY = LIGHT MOOD
+গম্ভীর পরিবেশে মন হালকা করে মজা।",হালকা হাস্যরস; গাম্ভীর্যের অভাব,"Frivolity, Humour","Gravity, Seriousness"
+201,Log,"LOG THE TRIP
+যাত্রার detail লিখে রাখা নথি।",যাত্রাপথের বিস্তারিত নথি,"Record, Journal","Omission, Erasure"
+202,Loquacious,"LOQUI = SPEAK
+যে থামতেই চায় না, সে খুব talkative।","খুব বেশি কথা বলে এমন, বাচাল","Talkative, Voluble","Taciturn, Quiet"
+203,Lucid,"LUC = LIGHT
+আলোয় যেমন স্পষ্ট, তেমনি সহজে বোঝা যায়।",স্পষ্ট ও সহজবোধ্য,"Clear, Coherent","Obscure, Confusing"
+204,Luminous,"LUMEN = LIGHT
+যা নিজেই glow করে বা আলো ছড়ায়।","আলো ছড়ায় এমন, দীপ্তিময়","Radiant, Glowing","Dim, Dark"
+205,Magnanimity,"MAGNUS + ANIMUS
+জিতেও যে উদার থাকে, তার মন বড়।","মহানুভবতা, উদারচিত্ততা","Generosity, Nobility","Pettiness, Spite"
+206,Malinger,"FAKE SICK, SKIP WORK
+কাজ ফাঁকি দিতে অসুস্থ হওয়ার ভান।",কাজ এড়াতে অসুস্থতার ভান করে যে,"Shirker, Skiver","Hard worker, Toiler"
+207,Malleable,"MALLET + ABLE
+হালকা hammer-এর চাপেও আকার বদলায়।",সহজে নতুন আকার দেওয়া যায় এমন,"Pliable, Shapeable","Rigid, Inflexible"
+208,Maverick,"MY WAY, MY RULES
+সবার ছক ছেড়ে নিজের পথে চলে যে।",প্রচলিত ধারা না মেনে নিজের পথে চলে যে,"Rebel, Individualist","Follower, Conformist"
+209,Mendacious,"MENDAX = LYING
+মিথ্যা কথা বলে বা তথ্য গোপন করে।","মিথ্যাবাদী, অসত্য","Deceitful, Dishonest","Honest, Truthful"
+210,Metamorphosis,"META + MORPH
+change + form, অর্থাৎ রূপের পুরো বদল।","রূপান্তর, রূপের আমূল পরিবর্তন","Transformation, Conversion","Stasis, Constancy"
+211,Meticulous,"MEASURE EVERY DETAIL
+ছোট ভুলও এড়াতে প্রতিটি detail যাচাই।",খুঁটিনাটিতে অত্যন্ত যত্নশীল,"Thorough, Scrupulous","Careless, Sloppy"
+212,Misanthrope,"MIS + ANTHROPE
+মানুষের প্রতি ঘৃণা বা গভীর অবিশ্বাস।",মানববিদ্বেষী ব্যক্তি,"People hater, Cynic","Humanitarian, Altruist"
+213,Mitigate,MAKE IT MILDER ক্ষতি বা কষ্টের মাত্রা কিছুটা কমাও।,"তীব্রতা কমানো, প্রশমিত করা","Ease, Lessen","Worsen, Aggravate"
+214,Mollify,MOLLIS = SOFT কারও রাগ soft করে তাকে শান্ত করো।,"রাগ কমানো, শান্ত করা","Soothe, Placate","Enrage, Provoke"
+215,Morose,"MORE ROSES, STILL SAD আরও rose দিলেও মনমরা ভাব কাটে না।",গোমড়ামুখো ও মনমরা,"Sullen, Gloomy","Cheerful, Joyful"
+216,Mundane,MONDAY ROUTINE রোজকার সাদামাটা কাজ মনে করো।,"নিত্যদিনের সাদামাটা, মামুলি","Ordinary, Routine","Unusual, Remarkable"
+217,Negate,NEG = NO EFFECT কার্যকারিতা একেবারে বাতিল হয়ে যায়।,"বাতিল করা, প্রভাব নাকচ করা","Nullify, Cancel","Preserve, Reinforce"
+218,Neophyte,NEO + PHYTE নতুন চারাগাছের মতোই একেবারে শিক্ষানবিস।,"নবীন, শিক্ষানবিস","Novice, Beginner","Expert, Veteran"
+219,Obdurate,DUR = HARD মত এত শক্ত যে বদলাতে চায় না।,"একগুঁয়ে, মত বদলাতে নারাজ","Stubborn, Unyielding","Flexible, Amenable"
+220,Obsequious,OBSESSIVELY SEEKS APPROVAL মন জোগাতে বাড়তি তোষামোদ করে।,অতিমাত্রায় তোষামোদকারী ও আজ্ঞাবহ,"Servile, Fawning","Assertive, Proud"
+221,Obviate,"OB + VIA সমস্যা পথেই সরাও, প্রয়োজনটাই ফুরায়।","প্রয়োজন দূর করা, অপ্রয়োজনীয় করে তোলা","Preclude, Avert","Necessitate, Require"
+222,Occlude,"CLOUD BLOCKS SUN মেঘ যেমন সূর্য ঢাকে, তেমনি পথ রুদ্ধ করা।","পথ বা মুখ আটকে দেওয়া, বন্ধ করা","Block, Obstruct","Unblock, Clear"
+223,Officious,OFFICE KNOW-IT-ALL কেউ না চাইলেও সবার কাজে নাক গলায়।,অযাচিত উপদেশ বা হস্তক্ষেপ করে এমন,"Meddlesome, Intrusive","Unobtrusive, Restrained"
+224,Onerous,ONUS = BURDEN দায়িত্ব যখন ভারী বোঝার মতো লাগে।,কষ্টসাধ্য ও ভারস্বরূপ,"Burdensome, Arduous","Easy, Effortless"
+225,Opprobrium,PUBLIC SCORN কোনো কাজের জন্য সবার তীব্র ধিক্কার।,"প্রকাশ্য তীব্র নিন্দা, ধিক্কার","Condemnation, Reproach","Acclaim, Praise"
+226,Oscillate,FAN SWINGS BOTH WAYS ফ্যানের মতো বারবার এদিক-ওদিক ঘোরা।,"দোল খাওয়া, বারবার এদিক-ওদিক যাওয়া","Sway, Swing","Settle, Stabilise"
+227,Ostentatious,SHOW OFF দেখানোর জন্যই বাড়তি জাঁকজমক।,লোক দেখানোর জন্য অতিরিক্ত জাঁকজমকপূর্ণ,"Showy, Pretentious","Modest, Restrained"
+228,Paragon,"PROBLEM GONE সব খুঁত gone, রইল আদর্শ উদাহরণ।",উৎকর্ষের আদর্শ দৃষ্টান্ত,"Exemplar, Epitome","Failure, Disgrace"
+229,Partisan,MY PARTY CAN DO NO WRONG নিজের দলের ভুলও চোখে পড়ে না।,কোনো দলের প্রতি পক্ষপাত করে এমন,"Biased, One-sided","Impartial, Neutral"
+230,Pathological,COMPULSION TAKEOVER অভ্যাসটা নিয়ন্ত্রণের বাইরে চলে গেছে।,অস্বাভাবিক মাত্রায় বদ্ধমূল বা নিয়ন্ত্রণহীন,"Compulsive, Abnormal","Normal, Healthy"
+231,Paucity,PAUCUS = FEW প্রয়োজনের তুলনায় পরিমাণ খুবই অল্প।,"অতি অল্প পরিমাণ, স্বল্পতা","Scarcity, Dearth","Abundance, Surplus"
+232,Pedantic,PICKY ABOUT TINY RULES তুচ্ছ নিয়ম নিয়েও পণ্ডিতি দেখানো।,তুচ্ছ নিয়ম বা খুঁটিনাটি নিয়ে অতিরিক্ত খুঁতখুঁতে,"Nitpicky, Overprecise","Flexible, Easygoing"
+233,Penchant,SOFT SPOT FOR কোনো কিছুর প্রতি আলাদা টান।,বিশেষ ঝোঁক বা প্রবল পছন্দ,"Predilection, Affinity","Aversion, Dislike"
+234,Penury,"NOT A PENNY পয়সা প্রায় নেই, চরম অভাব।","চরম দারিদ্র্য, নিঃস্বতা","Destitution, Indigence","Affluence, Wealth"
+235,Perennial,PER + ANNUS বছর পেরিয়েও থাকে বা আবার ফিরে আসে।,বছরের পর বছর টিকে থাকে বা ফিরে আসে এমন,"Enduring, Recurring","Temporary, Fleeting"
+236,Perfidious,TRUST BETRAYED যে আস্থার সুযোগ নিয়ে বিশ্বাস ভাঙে।,"বিশ্বাসঘাতক, বেঈমান","Treacherous, Disloyal","Loyal, Faithful"
+237,Perfunctory,JUST GET IT DONE মন না দিয়ে দায়সারাভাবে শেষ করা।,"দায়সারা, যত্ন বা আগ্রহ ছাড়াই করা","Cursory, Mechanical","Thorough, Careful"
+238,Permeable,LET WATER THROUGH ছিদ্র দিয়ে পানি বা গ্যাস পার হতে পারে।,যার ভেতর দিয়ে তরল বা গ্যাস যেতে পারে,"Porous, Pervious","Impermeable, Sealed"
+239,Pervasive,"SPREADS EVERYWHERE এক কোণে আটকে নেই, সবখানে ছড়িয়ে।","চারদিকে ছড়িয়ে আছে এমন, ব্যাপক","Widespread, Ubiquitous","Localised, Confined"
+240,Phlegmatic,STILL COOL UNDER PRESSURE চারপাশে হইচই হলেও মেজাজ শান্ত।,"ধীরস্থির, সহজে বিচলিত হয় না এমন","Impassive, Placid","Excitable, Emotional"
+241,Piety,PIOUS + DUTY ধর্মের প্রতি ভক্তি নিয়ে নিয়ম মেনে চলা।,ধর্মীয় ভক্তি ও নিষ্ঠা,"Devotion, Reverence","Impiety, Irreverence"
+242,Placate,ANGER DOWN রাগ কমিয়ে কাউকে শান্ত করো।,রাগ বা বিরক্তি শান্ত করা,"Appease, Pacify","Provoke, Agitate"
+243,Plasticity,SHAPE CAN CHANGE নরম মাটি নতুন আকার নেয় সহজেই।,সহজে আকার বদলানোর ক্ষমতা,"Malleability, Pliability","Rigidity, Inflexibility"
+244,Platitude,"FLAT ATTITUDE বারবার শোনা কথা, নতুন ভাবনা নেই।",বহুবার বলা গতানুগতিক ও ফাঁপা কথা,"Stock phrase, Banality","Fresh idea, Insight"
+245,Plethora,"PLATE OVERFLOW প্লেট উপচে পড়ছে, খাবারের আধিক্য।",বিপুল পরিমাণ বা আধিক্য,"Abundance, Profusion","Scarcity, Paucity"
+246,Plummet,LIKE A LEAD WEIGHT সীসার বাটখারার মতো দ্রুত নিচে নামা।,হঠাৎ খুব দ্রুত নিচে নেমে যাওয়া,"Plunge, Nosedive","Soar, Surge"
+247,Porous,PORES LET WATER IN ছোট ছোট ছিদ্র দিয়ে পানি ঢোকে।,"ক্ষুদ্র ছিদ্র আছে, তরল চুঁইয়ে যেতে পারে","Permeable, Pervious","Impermeable, Nonporous"
+248,Pragmatic,"WHAT WORKS বাস্তবে যে উপায় কাজে দেয়, সেটাই বেছে নাও।","বাস্তববাদী, কাজে লাগবে এমন সমাধানমুখী","Practical, Realistic","Impractical, Idealistic"
+249,Preamble,PRE + WALK মূল কথায় ঢোকার আগের ছোট্ট ভূমিকা।,মূল বক্তব্য বা লেখার শুরুর ভূমিকা,"Introduction, Preface","Afterword, Epilogue"
+250,Precarious,NEEDS EXTRA CARE নড়বড়ে বা ঝুঁকিপূর্ণ বলে বাড়তি সাবধানতা দরকার।,"নড়বড়ে, অনিশ্চিত বা ঝুঁকিপূর্ণ","Unstable, Risky","Stable, Secure"
+251,Precipitate,SET IT OFF একটা ধাক্কায় হঠাৎ ঘটনার শুরু।,হঠাৎ কোনো ঘটনা ঘটিয়ে দেওয়া,"Trigger, Bring on","Prevent, Avert"
+252,Precursor,"PRE + RUNNER আগে আসে, পরের রূপের পথ তৈরি করে।",যা আগে এসে পরের কিছুর পথ তৈরি করে,"Forerunner, Predecessor","Successor, Follow-up"
+253,Presumptuous,PRESUME TOO MUCH অনুমতি আছে ধরে নিয়ে সীমা ছাড়ানো।,অধিকার আছে ধরে নিয়ে ধৃষ্টতা করে এমন,"Overbold, Impertinent","Modest, Deferential"
+254,Prevaricate,DODGE THE ANSWER সোজা উত্তর না দিয়ে কথা ঘোরাও।,সত্য বা সরাসরি উত্তর এড়িয়ে কথা বলা,"Evade, Hedge","Be direct, Be frank"
+255,Pristine,"STILL UNTOUCHED যেমন নতুন ছিল, তেমনই অক্ষত ও পরিষ্কার।","একেবারে নির্মল, অক্ষত বা অনাঘ্রাত","Unspoiled, Immaculate","Tarnished, Soiled"
+256,Probity,PASS THE PROBE তদন্ত করলেও যার সততায় দাগ মেলে না।,অটল নৈতিক সততা ও ন্যায়নিষ্ঠা,"Integrity, Rectitude","Dishonesty, Corruption"
+257,Problematic,A PROBLEM IN IT এতে এমন বাধা আছে যা সমস্যায় ফেলে।,সমস্যা তৈরি করে বা জটিলতা আনে এমন,"Troublesome, Difficult","Simple, Hassle-free"
+258,Prodigal,DIG INTO ALL SAVINGS বেহিসাবি খরচে সঞ্চয় খুঁড়ে শেষ।,"অপচয়ী, বেহিসাবি খরচ করে এমন","Wasteful, Extravagant","Frugal, Thrifty"
+259,Profound,RIGHT TO THE BOTTOM ভাবনার গভীর তলা পর্যন্ত পৌঁছায়।,গভীর ও তাৎপর্যপূর্ণ,"Deep, Penetrating","Superficial, Shallow"
+260,Prohibitive,PRICE SAYS NO দাম এত বেশি যে নেওয়াই সম্ভব হয় না।,এত ব্যয়বহুল যে খরচ বহন করা যায় না,"Exorbitant, Unaffordable","Affordable, Reasonable"
+261,Proliferate,"PRO + LIFE + RATE বাড়ার রেট খুব বেশি, তাই সংখ্যা দ্রুত বাড়ে।",সংখ্যায় দ্রুত বেড়ে যাওয়া,"Multiply, Burgeon","Dwindle, Decrease"
+262,Propensity,NATURAL LEANING যে কাজের দিকে মন আপনাআপনি ঝোঁকে।,কোনো কাজের প্রতি স্বাভাবিক প্রবণতা,"Tendency, Inclination","Aversion, Disinclination"
+263,Propitiate,WIN BACK FAVOUR রাগ ভাঙিয়ে আবার মন জেতার চেষ্টা।,রাগ শান্ত করে আবার অনুগ্রহ পাওয়ার চেষ্টা করা,"Appease, Conciliate","Enrage, Alienate"
+264,Propriety,ACT PROPERLY পরিস্থিতি বুঝে শোভন আচরণ করো।,পরিস্থিতির উপযোগী শিষ্টাচার ও আচরণ,"Decorum, Decency","Impropriety, Indecency"
+265,Proscribe,"O FOR NO PROSCRIBE-এ O মানে NO, নিয়ম করে বারণ।",আনুষ্ঠানিকভাবে নিষিদ্ধ ঘোষণা করা,"Ban, Forbid","Permit, Authorize"
+266,Pungent,"SHARP SMELL এমন ঝাঁজ, নাকে লাগলেই টের পাওয়া যায়।",ঝাঁঝালো স্বাদ বা তীব্র গন্ধযুক্ত,"Sharp, Acrid","Mild, Bland"
+267,Qualified,"YES, IF সম্মতি আছে, তবে শর্তও আছে।","শর্তযুক্ত, সীমিত","Conditional, Limited","Unconditional, Absolute"
+268,Quibble,PICK AT THE LITTLE THINGS ছোটখাটো বিষয় নিয়েই খুঁত ধরা।,তুচ্ছ বিষয় নিয়ে খুঁত ধরা বা তর্ক করা,"Nitpick, Cavil","Agree, Concur"
+269,Quiescent,"QUIET SCENE সবকিছু থেমে আছে, আপাতত কোনো নড়াচড়া নেই।",আপাতত নিষ্ক্রিয় বা নিস্তব্ধ,"Dormant, Inactive","Active, Agitated"
+270,Rarefied,THIN AIR উঁচুতে বাতাসের ঘনত্ব কমে যায়।,"কম ঘনত্বের, বিশেষত বাতাস","Thin, Less dense","Dense, Thick"
+271,Recalcitrant,REBEL AND RESIST নির্দেশ শুনেও জেদ করে মানে না।,"একগুঁয়ে ও অবাধ্য, মানতে নারাজ","Defiant, Unruly","Compliant, Obedient"
+272,Recant,"TAKE IT BACK আগে যা বলেছিলে, তা ফিরিয়ে নাও।",আগে বলা কথা বা মত প্রত্যাহার করা,"Retract, Disavow","Reaffirm, Maintain"
+273,Recluse,RE + CLOSE সমাজের দরজা বন্ধ করে একা থাকা।,লোকজন এড়িয়ে নির্জনে থাকেন যিনি,"Hermit, Loner","Socialite, Extrovert"
+274,Recondite,HARD TO DECIPHER এত দুর্বোধ্য যে খুব কম মানুষ বোঝে।,"বোঝা কঠিন, অল্প লোকের জানা","Abstruse, Arcane","Simple, Accessible"
+275,Refractory,FIREPROOF BRICK ভাটির প্রচণ্ড তাপেও ইট টিকে থাকে।,প্রচণ্ড তাপ সহ্য করতে পারে এমন,"Heatproof, Heat-resistant","Heat-sensitive, Fusible"
+276,Refute,REFUSE WITH PROOF প্রমাণ দেখিয়ে দাবিটা ভুল প্রমাণ করো।,"প্রমাণ দিয়ে ভুল দেখানো, খণ্ডন করা","Disprove, Rebut","Confirm, Validate"
+277,Relegate,SEND TO THE BACK আগের চেয়ে নিচের অবস্থানে পাঠিয়ে দেওয়া।,নিচের পদ বা অবস্থানে নামিয়ে দেওয়া,"Demote, Downgrade","Promote, Elevate"
+278,Reproach,CALL OUT A FAULT ভুলটা দেখিয়ে অসন্তোষ জানাও।,ভুলের জন্য দোষারোপ বা ভর্ৎসনা করা,"Rebuke, Chide","Praise, Commend"
+279,Reprobate,"FAIL THE MORAL TEST বারবার অসৎ কাজ করে, অনুশোচনাও নেই।",নীতিহীন ও দুশ্চরিত্র ব্যক্তি,"Scoundrel, Miscreant","Saint, Decent person"
+280,Repudiate,FLATLY REJECT দাবি বা দায় স্পষ্টভাবে অস্বীকার করো।,দৃঢ়ভাবে প্রত্যাখ্যান করা বা দায় অস্বীকার করা,"Reject, Disavow","Accept, Endorse"
+281,Rescind,CANCEL THE ORDER আগের আদেশ আনুষ্ঠানিকভাবে তুলে নাও।,আনুষ্ঠানিকভাবে বাতিল করা,"Revoke, Repeal","Enact, Reinstate"
+282,Resolution,STAY THE COURSE বাধা এলেও লক্ষ্য থেকে সরে যেয়ো না।,দৃঢ় সংকল্প,"Resolve, Determination","Indecision, Irresolution"
+283,Resolve,RE + SOLVE আবার সমাধান খুঁজে বিরোধ মেটাও।,বিরোধ বা সমস্যা মেটানো,"Settle, Solve","Prolong, Aggravate"
+284,Reticent,RETIRE + SILENT কথা নিজের কাছেই রাখে যে মানুষ।,মনের কথা প্রকাশে অনিচ্ছুক,"Reserved, Taciturn","Talkative, Forthcoming"
+285,Reverent,REVEREND + RESPECT রেভারেন্ডকে মনে করে গভীর শ্রদ্ধার কথা ভাবো।,গভীর শ্রদ্ধাশীল,"Respectful, Deferential","Irreverent, Disrespectful"
+286,Sage,"SAGE + SAPIENS Sapiens মানে জ্ঞানী, sage মানে প্রাজ্ঞ ব্যক্তি।",প্রাজ্ঞ ব্যক্তি,"Wise person, Savant","Fool, Simpleton"
+287,Salubrious,"SALUS = HEALTH সালুস মানে স্বাস্থ্য, সেখান থেকে স্বাস্থ্যকর।",স্বাস্থ্যকর বা স্বাস্থ্যের পক্ষে হিতকর,"Healthful, Wholesome","Unhealthy, Harmful"
+288,Sanction,STAMP OF APPROVAL অনুমোদনের সিল পড়লেই কাজের অনুমতি।,আনুষ্ঠানিক অনুমোদন দেওয়া,"Authorize, Approve","Forbid, Prohibit"
+289,Satiate,SAT + I + ATE বসে এত খেলাম যে ক্ষুধা পুরো মিটল।,ক্ষুধা বা আকাঙ্ক্ষা পুরোপুরি মেটানো,"Sate, Satisfy","Deprive, Starve"
+290,Saturate,SOAK TO THE LIMIT এতটা ভেজাও যে আর জল ধরে না।,পুরোপুরি ভিজিয়ে দেওয়া,"Soak, Drench","Dry, Dehydrate"
+291,Savor,SLOW BITE ধীরে খেয়ে স্বাদটা মন দিয়ে উপভোগ করো।,মন দিয়ে স্বাদ উপভোগ করা,"Relish, Enjoy","Dislike, Detest"
+292,Secrete,GLANDS GIVE OUT গ্রন্থি থেকে ঘাম বা মোম বের হওয়ার কথা ভাবো।,গ্রন্থি থেকে কোনো পদার্থ নিঃসরণ করা,"Exude, Release","Absorb, Reabsorb"
+293,Shard,SHARP + HARD শক্ত পাত্র ভাঙলে যে ধারালো টুকরো থাকে।,কাচ বা মাটির পাত্রের ভাঙা টুকরো,"Fragment, Splinter","Whole, Intact piece"
+294,Skeptic,SHOW ME PROOF প্রমাণ না দেখলে সহজে মানবে না।,সহজে বিশ্বাস করেন না এমন ব্যক্তি,"Doubter, Questioner","Believer, Adherent"
+295,Solicitous,WORRIED CARE কারও জন্য চিন্তা করে যত্ন নেওয়ার ভাব।,উদ্বিগ্ন ও যত্নশীল,"Attentive, Caring","Indifferent, Unconcerned"
+296,Soporific,"SOPOR = SLEEP সোপোর মানে গভীর ঘুম, শব্দটি ঘুম ধরায়।",ঘুম ধরায় এমন,"Sedative, Sleep-inducing","Stimulating, Invigorating"
+297,Specious,"LOOKS RIGHT দেখে ঠিক মনে হয়, ভেতরে ফাঁকি।",সত্য বলে মনে হয় কিন্তু আসলে ভুল,"Misleading, Fallacious","Sound, Valid"
+298,Spectrum,THE WHOLE RANGE এক প্রান্ত থেকে অন্য প্রান্ত পর্যন্ত পুরো পরিসর।,সম্পর্কিত নানা রং বা বিষয়ের বিস্তৃতি,"Range, Gamut","Single point, Single color"
+299,Sporadic,SCATTERED SPORES ছড়ানো স্পোরের মতো এখানে ওখানে অনিয়মিত।,অনিয়মিত বিরতিতে ঘটে এমন,"Intermittent, Irregular","Continuous, Regular"
+300,Stigma,STICKY MARK লজ্জার ছাপ যেন আঠার মতো লেগে থাকে।,সামাজিক কলঙ্ক বা লজ্জার ছাপ,"Disgrace, Shame","Honor, Distinction"
+301,Stint,FIXED SHIFT কাজের নির্দিষ্ট মেয়াদ মনে রাখো।,কোনো কাজের নির্দিষ্ট মেয়াদ,"Spell, Term","Career, Long tenure"
+302,Stipulate,MAKE IT A MUST শর্তটা এমনভাবে দাও যেন মানতেই হয়।,শর্ত নির্দিষ্ট করে দেওয়া,"Specify, Require","Waive, Relax"
+303,Stolid,STOLID SOUNDS SOLID সলিড পাথরের মতো মুখে কোনো ভাব নেই।,নির্বিকার ও আবেগহীন,"Impassive, Unemotional","Animated, Expressive"
+304,Striated,"STRIA = GROOVE স্ট্রিয়া মানে খাঁজ, পাশাপাশি দাগ ভাবো।",সমান্তরাল দাগ বা খাঁজ দেওয়া,"Banded, Striped","Plain, Unstriped"
+305,Strut,PROUD PARADE বুক ফুলিয়ে ভাব দেখিয়ে হাঁটার কথা ভাবো।,দেমাক দেখিয়ে হাঁটা,"Swagger, Parade","Slouch, Skulk"
+306,Strut,STRUT = SUPPORT ঠেকনা দণ্ড ভার ধরে রাখে।,কাঠামো ঠেকিয়ে রাখার দণ্ড,"Brace, Prop","Load, Weak point"
+307,Subpoena,COURT CALLS আদালতের লিখিত ডাকে হাজির হতে হয়।,আদালতে হাজিরার লিখিত আদেশ,"Summons, Writ","Exemption, Release"
+308,Subside,WATER GOES DOWN জল নেমে যাওয়ার মতো ধীরে ধীরে কমে।,ধীরে ধীরে কমে যাওয়া,"Abate, Recede","Intensify, Surge"
+309,Substantiate,SHOW THE EVIDENCE দাবির পক্ষে হাতে প্রমাণ দেখাও।,প্রমাণ দিয়ে দাবির সত্যতা প্রতিষ্ঠা করা,"Corroborate, Verify","Disprove, Refute"
+310,Supersede,NEW TAKES OVER নতুনটি এসে পুরোনোটির কাজ নেয়।,পুরোনোটির জায়গা দখল করা,"Replace, Supplant","Retain, Preserve"
+311,Supposition,SUPPOSE IT FIRST সাপোজ করে ধরে নেওয়া কথাই অনুমান।,প্রমাণ ছাড়া ধরে নেওয়া অনুমান,"Conjecture, Assumption","Fact, Certainty"
+312,Tacit,SILENT YES কথা ছাড়াই সম্মতি বা বোঝাপড়া।,মুখে বলা হয়নি তবু বোঝা যায় এমন,"Implicit, Unspoken","Explicit, Stated"
+313,Tangential,OFF ON A TANGENT মূল আলাপ ছেড়ে পাশের প্রসঙ্গে চলে যাওয়া।,মূল বিষয়ের বাইরে চলে যায় এমন,"Digressive, Peripheral","Pertinent, Central"
+314,Tenuous,THIN THREAD পাতলা সুতোয় ঝুলে থাকা দুর্বল যোগসূত্র।,দুর্বল বা ভঙ্গুর,"Flimsy, Weak","Robust, Substantial"
+315,Tirade,ANGER GOES ON রাগের কথা টেনে লম্বা করা।,রাগভরা দীর্ঘ সমালোচনামূলক বক্তৃতা,"Harangue, Diatribe","Praise, Commendation"
+316,Torpor,TORPERE = NUMB অসাড় শরীরের মতো ঝিমিয়ে থাকা।,অবসন্ন ও নিষ্ক্রিয় অবস্থা,"Lethargy, Inactivity","Vigor, Alertness"
+317,Tortuous,TWIST AFTER TWIST এক বাঁকের পর আরেক বাঁক।,এঁকেবেঁকে চলা বা প্যাঁচানো,"Winding, Serpentine","Straight, Direct"
+318,Tractable,TRACK + ABLE যাকে সহজে লাইনে রাখা যায়।,সহজে সামলানো বা বশ মানানো যায় এমন,"Docile, Amenable","Stubborn, Intractable"
+319,Transgression,CROSS THE LINE নিয়মের সীমা পেরোনোই নিয়মভঙ্গ।,"নিয়ম, আইন বা নীতি লঙ্ঘনের কাজ","Violation, Misdeed","Compliance, Obedience"
+320,Truculence,PICK A FIGHT সামান্যতেই মারমুখী হয়ে ওঠার ভাব।,মারমুখী ভাব বা আক্রমণাত্মক মনোভাব,"Belligerence, Pugnacity","Gentleness, Amiability"
+321,Vacillate,OSCILLATE দুই সিদ্ধান্তের মাঝে দোল খাওয়া।,সিদ্ধান্তহীনতায় দোদুল্যমান হওয়া,"Waver, Hesitate","Decide, Resolve"
+322,Venerate,VENUS + RESPECT ভেনাসের প্রতি গভীর ভক্তির মতো শ্রদ্ধা।,গভীরভাবে শ্রদ্ধা করা,"Revere, Esteem","Scorn, Despise"
+323,Veracious,VERUS = TRUE সত্য বলাই যার অভ্যাস।,সত্যবাদী বা সত্যনিষ্ঠ,"Truthful, Honest","Deceitful, Dishonest"
+324,Verbose,WORD OVERDOSE প্রয়োজনের চেয়ে বেশি শব্দ।,প্রয়োজনের চেয়ে বেশি শব্দে ভরা,"Wordy, Long-winded","Concise, Succinct"
+325,Viable,"VIA + ABLE কাজটা করার পথ আছে, তাই কার্যকর।",বাস্তবায়নযোগ্য ও কার্যকর,"Workable, Feasible","Impractical, Unfeasible"
+326,Viscous,THICK LIKE SYRUP ঘন সিরাপ ঢাললে ধীরে নামে।,"ঘন, আঠালো ও ধীরে প্রবাহিত","Thick, Gooey","Thin, Runny"
+327,Vituperative,HARSH SCOLDING কথায় তীব্র ভর্ৎসনা বা গালাগাল।,তীব্র গালাগাল বা কটুকথায় ভরা,"Abusive, Scathing","Laudatory, Kind"
+328,Volatile,CHANGE IN A FLASH অবস্থা হঠাৎ উল্টে যেতে পারে।,দ্রুত ও অনিশ্চিতভাবে বদলায় এমন,"Unstable, Unpredictable","Stable, Steady"
+329,Warranted,WARRANT = REASON যথেষ্ট কারণ থাকলে সিদ্ধান্ত ন্যায্য হয়।,যথেষ্ট কারণ আছে বলে ন্যায্য,"Justified, Defensible","Unjustified, Baseless"
+330,Wary,WATCH BEFORE YOU STEP ঝুঁকি দেখলে আগে খেয়াল করো।,সম্ভাব্য ঝুঁকি নিয়ে সতর্ক,"Cautious, Watchful","Reckless, Heedless"
+331,Welter,ONE BIG JUMBLE এলোমেলো জট বা স্তূপ।,এলোমেলো জট বা বিশৃঙ্খল স্তূপ,"Jumble, Tangle","Order, Organization"
+332,Whimsical,WHIM + MUSICAL খেয়ালখুশির সুরের মতো মজার ও কল্পনাময়।,"খেয়ালি, কল্পনাময় ও মজার","Fanciful, Playful","Realistic, Solemn"
+333,Zealot,ZEAL + A LOT অতিরিক্ত উৎসাহে যে গোঁড়া হয়ে যায়।,কোনো বিষয়ে গোঁড়া বা অতিউৎসাহী ব্যক্তি,"Fanatic, Extremist","Moderate, Casual fan"
